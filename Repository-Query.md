@@ -12,7 +12,7 @@ On getting a successful response, the app provides us with :
 - List of Languages Used
 - A Pie Chart showing all the Contributors and their Contributions
 - Total number of Commits
-- [Icon](https://github.com/febkosq8/GStatTracker/wiki/Features#mark-an-repository-as-active) depicting if the Repository was Active
+- [Icon depicting if the Repository was Active](https://github.com/febkosq8/GStatTracker/wiki/Features#mark-an-repository-as-active)
 
 ---
 
