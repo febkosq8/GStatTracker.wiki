@@ -1,8 +1,8 @@
-User can utilize this page to get information about a particular GitHub user and their repositories. When logged in, our app will be able to access private data if available.
+User can utilize [this](https://gstattracker.tk/user) page to get information about a particular GitHub user and their repositories. When logged in, our app will be able to access private data if available.
 
-The UI includes an input bar where the _username_ of the author is given, a dropdown to select the amount of entries to be shown per page along with the submit button. 
+The UI includes an input bar where the _username_ of the author is given, a dropdown to select the amount of entries to be shown [per page](https://github.com/febkosq8/GStatTracker/wiki/Features#max-entries-per-page) along with the submit button.
 
-On getting a successful response,the app provides a page selector:
+On getting a successful response, the app provides a page selector along with :
 
 - User Name
 - Name
@@ -18,8 +18,8 @@ On getting a successful response,the app provides a page selector:
   - Description
   - URL
 
+---
 
-***
-Screenshot of User Query Page
+Screenshot of the User Query Page
 
-![image](https://user-images.githubusercontent.com/33223665/189756516-d3025bb3-eb38-4e42-8615-3936c4a0e57e.png)
+![User Query Page](https://user-images.githubusercontent.com/33223665/189756516-d3025bb3-eb38-4e42-8615-3936c4a0e57e.png)
