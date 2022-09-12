@@ -1,5 +1,3 @@
-# Home
-
 This is where all our default landing page.
 All pages should always consist of our Header, NavBar and Footer. The NavBar consists of all possible links to pages that they can access.
 
