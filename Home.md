@@ -2,7 +2,7 @@ This is where all our default landing page.
 All pages should always consist of our Header, NavBar and Footer. The NavBar consists of all possible links to pages that they can access.
 
 The user will be able to navigate to _User Query_, _Repository Query_, _Repository Commits Query_ & the _Configuration_ page when **they are not logged in**.
-When a user is logged in they will be able to access all pages, which includes _User Query_, _Repository Query_, _Bulk Repository Query_, _Individual Commit Query_, _Repository Commits Query_, _Analyze Repository_ & the C_onfiguration_ page.
+When a user is logged in they will be able to access all pages, which includes _User Query_, _Repository Query_, _Bulk Repository Query_, _Individual Commit Query_, _Repository Commits Query_, _Analyze Repository_ & the _Configuration_ page.
 ***
 Screenshot of Home Page
 
