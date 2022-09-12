@@ -1,7 +1,7 @@
 This is where all our default landing page.
 All pages should always consist of our Header, NavBar and Footer. The NavBar consists of all possible links to pages that they can access.
 
-Access to various Pages [Read More](https://github.com/febkosq8/GStatTracker/wiki/Features#authentication-system)
+### Access to various Pages [Read More](https://github.com/febkosq8/GStatTracker/wiki/Features#authentication-system)
 
 - The user will be able to navigate to [_User Query_](https://github.com/febkosq8/GStatTracker/wiki/User-Query), [_Repository Query_](https://github.com/febkosq8/GStatTracker/wiki/Repository-Query), [_Repository Commits Query_](https://github.com/febkosq8/GStatTracker/wiki/Repository-Commit-Query) & the [_Configuration_](https://github.com/febkosq8/GStatTracker/wiki/Configuration) page when **they are not logged in**.
 
