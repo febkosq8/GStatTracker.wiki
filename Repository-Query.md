@@ -16,6 +16,6 @@ On getting a successful response, the app provides us with :
 
 ---
 
-Screenshot of Repository Query Page
+Screenshot of the Repository Query Page
 
 ![Repository Query Page](https://user-images.githubusercontent.com/33223665/189766260-4a8f101d-cfb1-41c4-b185-8527bce9366b.png)
