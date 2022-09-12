@@ -13,6 +13,6 @@ On getting a successful response, the app provides us with a list of repositorie
 
 ---
 
-Screenshot of Bulk Repository Query Page
+Screenshot of the Bulk Repository Query Page
 
 ![Bulk Repository Query Page](https://user-images.githubusercontent.com/33223665/189767302-e01c2a87-78cd-46cd-97a7-6fc940d6083c.png)
