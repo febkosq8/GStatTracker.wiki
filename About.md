@@ -5,7 +5,7 @@ Built by incorporating libraries and services like ReactJS, NodeJS, MongoDB, Boo
 
 It has a scalable design and supports many functions that enable a good overview onto various data points available from GitHub API.
 
-# Pages
+Pages
 
 >Read about what you features you can achieve from the individual pages below :
 
