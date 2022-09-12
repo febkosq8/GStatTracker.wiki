@@ -4,6 +4,8 @@ Our application contains a wide variety of features that can be configured by th
 
 The user can install our [GitHub App](https://github.com/apps/gstat-tracker) to their account. This allows the application to access private user data when needed. The user can login to our application using their GitHub account and the application will fetch the user's data from the GitHub API using their unique access token. The user can also logout of the application and the application will delete all the user's login data from the local storage.
 
+Some pages need the user to be logged in to access them. If the user is not logged in, then they will be redirected to the Home page. If the user is logged in, then they will be able to access the page.
+
 # GitHub API Limits
 
 The user can view the GitHub API limits and the time at which the limits will reset. The user can also view the number of API calls made by the application and the number of API calls remaining. These values are unique for the particular user rather than the application itself.
