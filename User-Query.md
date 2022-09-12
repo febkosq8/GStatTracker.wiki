@@ -2,7 +2,7 @@ User can utilize this page to get information about a particular GitHub user and
 
 The UI includes an input bar where the _username_ of the author is given, a dropdown to select the amount of entries to be shown per page along with the submit button. 
 
-On getting a successful response,the app provides:
+On getting a successful response,the app provides a page selector:
 
 - User Name
 - Name
