@@ -2,7 +2,7 @@
 
 ### [Features](https://github.com/febkosq8/GStatTracker/wiki/Features)
 
-### [Home](https://github.com/febkosq8/GStatTracker/wiki)
+### [Home](https://github.com/febkosq8/GStatTracker/wiki/Home-Page)
 
 ### [User Query](https://github.com/febkosq8/GStatTracker/wiki/User-Query)
 
