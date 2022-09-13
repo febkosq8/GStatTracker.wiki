@@ -1,4 +1,4 @@
-### [Wiki Home / About GStat Tracker](https://github.com/febkosq8/GStatTracker/wiki/About-GStat-Tracker)
+### [About GStat Tracker](https://github.com/febkosq8/GStatTracker/wiki/About-GStat-Tracker)
 
 ### [Features](https://github.com/febkosq8/GStatTracker/wiki/Features)
 
