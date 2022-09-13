@@ -23,7 +23,10 @@ Read about what you features you can achieve from the individual pages below :
 
 ### 8. [Configuration](https://github.com/febkosq8/GStatTracker/wiki/Configuration)
 
-
 ## Features
 
 You can find a list of top features of our application [here](https://github.com/febkosq8/GStatTracker/wiki/Features)
+
+## Development Updates
+
+You can find more about the development of our application [here](https://github.com/febkosq8/GStatTracker/wiki/Development-Updates)
