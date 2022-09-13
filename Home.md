@@ -9,7 +9,7 @@ It has a scalable design and supports many functions that enable a good overview
 
 Read about what you features you can achieve from the individual pages below :
 
-### 1. [Home](https://github.com/febkosq8/GStatTracker/wiki)
+### 1. [Home](https://github.com/febkosq8/GStatTracker/wiki/Home-Page)
 
 ### 2. [User Query](https://github.com/febkosq8/GStatTracker/wiki/User-Query)
 
