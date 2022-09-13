@@ -6,7 +6,10 @@ On page load, the app provides us with :
 
 - Server Status (Online / Offline)
 
-- Default Configuration -[Max Entries per Page](https://github.com/febkosq8/GStatTracker/wiki/Features#max-entries-per-page) -[Time allowed to fetch from Server Log Database](https://github.com/febkosq8/GStatTracker/wiki/Features#server-cache-fetch) -[Mark an Repository as Active](https://github.com/febkosq8/GStatTracker/wiki/Features#mark-an-repository-as-active)
+- Default Configuration 
+  - [Max Entries per Page](https://github.com/febkosq8/GStatTracker/wiki/Features#max-entries-per-page) 
+  - [Time allowed to fetch from Server Log Database](https://github.com/febkosq8/GStatTracker/wiki/Features#server-cache-fetch) 
+  - [Mark an Repository as Active](https://github.com/febkosq8/GStatTracker/wiki/Features#mark-an-repository-as-active)
 
 - [GitHub API Status](https://github.com/febkosq8/GStatTracker/wiki/Features#github-api-limits)
 
