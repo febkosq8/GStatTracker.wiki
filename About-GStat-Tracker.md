@@ -3,15 +3,22 @@ Built by incorporating libraries and services like ReactJS, NodeJS, MongoDB, Boo
 
 It has a scalable design and supports many functions that enable a good overview onto various data points available from GitHub API.
 
-Pages
+### Pages
 
->Read about what you features you can achieve from the individual pages below :
+Read about what you features you can achieve from the individual pages below :
 
 ### 1. [Home](https://github.com/febkosq8/GStatTracker/wiki)
+
 ### 2. [User Query](https://github.com/febkosq8/GStatTracker/wiki/User-Query)
+
 ### 3. [Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Query)
+
 ### 4. [Bulk Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Bulk-Repository-Query)
+
 ### 5. [Individual Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Individual-Commit-Query)
+
 ### 6. [Repository Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Commit-Query)
+
 ### 7. [Analyze Repository](https://github.com/febkosq8/GStatTracker/wiki/Analyze-Repository)
+
 ### 8. [Configuration](https://github.com/febkosq8/GStatTracker/wiki/Configuration)
