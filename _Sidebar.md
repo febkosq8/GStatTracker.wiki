@@ -1,0 +1,1 @@
+[About GStat Tracker](https://github.com/febkosq8/GStatTracker/wiki/About-GStat-Tracker)
