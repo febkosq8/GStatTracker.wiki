@@ -2,7 +2,7 @@ User can utilize [this](https://gstattracker.tk/repocommit) page to get informat
 
 The UI includes an input bar where the _repository directory (author/repository name)_ , a dropdown to select the amount of entries to be shown [per page](https://github.com/febkosq8/GStatTracker/wiki/Features#max-entries-per-page) is given along with the submit button.
 
-On getting a successful response, the app provides us with :
+On getting a successful response, the app provides a page selector, a filter by author along with:
 
 - Number of Commits being shown
 - Button that will Show / Hide a Line Graph depicting the Number of Commits per Author per Day
