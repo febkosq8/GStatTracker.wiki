@@ -1,8 +1,8 @@
-### [About GStat Tracker](https://github.com/febkosq8/GStatTracker/wiki/About-GStat-Tracker)
+### [Wiki Home / About GStat Tracker](https://github.com/febkosq8/GStatTracker/wiki/About-GStat-Tracker)
 
 ### [Features](https://github.com/febkosq8/GStatTracker/wiki/Features)
 
-### [Home](https://github.com/febkosq8/GStatTracker/wiki/Home-Page)
+### [Home Page](https://github.com/febkosq8/GStatTracker/wiki/Home-Page)
 
 ### [User Query](https://github.com/febkosq8/GStatTracker/wiki/User-Query)
 
