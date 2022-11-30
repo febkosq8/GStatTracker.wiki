@@ -1,34 +1,19 @@
-## About GStat Tracker
+# **Deployment Status**
 
-[GStatTracker](https://gstattracker.tk/) is a web based application that helps to monitor various statistics of various GitHub users and their repositories.
-Built by incorporating libraries and services like ReactJS, NodeJS, MongoDB, BootStrap, SCSS, Google Analytics 4 to work with the [GitHub REST API](https://docs.github.com/en/rest).
+Frontend ![GStatViewer](https://img.shields.io/website-up-down-green-red/https/gstattracker.tk.svg)
 
-It has a scalable design and supports many functions that enable a good overview onto various data points available from GitHub API.
+Backend ![GStatCore](https://img.shields.io/website-up-down-green-red/https/g-stat-core.herokuapp.com.svg)
 
-## Pages
+# **Development Status** ![Generic badge](https://img.shields.io/badge/Published-green.svg)
 
-Read about what you features you can achieve from the individual pages below :
+The project is open source and the source code for the application is available in the repository.
 
-### 1. [Home Page](https://github.com/febkosq8/GStatTracker/wiki/Home-Page)
+Maintenance Schedule - Not Planned
 
-### 2. [User Query](https://github.com/febkosq8/GStatTracker/wiki/User-Query)
+# **Development Team**
 
-### 3. [Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Query)
+Febkosq8 - [GitHub](https://github.com/febkosq8)
 
-### 4. [Bulk Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Bulk-Repository-Query)
+# **Known Bugs**
 
-### 5. [Individual Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Individual-Commit-Query)
-
-### 6. [Repository Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Commit-Query)
-
-### 7. [Analyze Repository](https://github.com/febkosq8/GStatTracker/wiki/Analyze-Repository)
-
-### 8. [Configuration](https://github.com/febkosq8/GStatTracker/wiki/Configuration)
-
-## Features
-
-You can find a list of top features of our application [here](https://github.com/febkosq8/GStatTracker/wiki/Features)
-
-## Development Updates
-
-You can find more about the development of our application [here](https://github.com/febkosq8/GStatTracker/wiki/Development-Updates)
+None yet :)
