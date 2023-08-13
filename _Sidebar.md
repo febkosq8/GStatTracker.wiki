@@ -1,34 +1,21 @@
-## About GStat Tracker
+### [About GStat Tracker](https://github.com/febkosq8/GStatTracker/wiki)
 
-[GStatTracker](https://gstatviewer.pages.dev/) is a web based application that helps to monitor various statistics of various GitHub users and their repositories.
-Built by incorporating libraries and services like ReactJS, NodeJS, MongoDB, BootStrap, SCSS, Google Analytics 4 to work with the [GitHub REST API](https://docs.github.com/en/rest).
+### [Features](https://github.com/febkosq8/GStatTracker/wiki/Features)
 
-It has a scalable design and supports many functions that enable a good overview onto various data points available from GitHub API.
+### [Home Page](https://github.com/febkosq8/GStatTracker/wiki/Home-Page)
 
-## Pages
+### [User Query](https://github.com/febkosq8/GStatTracker/wiki/User-Query)
 
-Read about what you features you can achieve from the individual pages below :
+### [Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Query)
 
-### 1. [Home Page](https://github.com/febkosq8/GStatTracker/wiki/Home-Page)
+### [Bulk Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Bulk-Repository-Query)
 
-### 2. [User Query](https://github.com/febkosq8/GStatTracker/wiki/User-Query)
+### [Individual Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Individual-Commit-Query)
 
-### 3. [Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Query)
+### [Repository Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Commit-Query)
 
-### 4. [Bulk Repository Query](https://github.com/febkosq8/GStatTracker/wiki/Bulk-Repository-Query)
+### [Analyze Repository](https://github.com/febkosq8/GStatTracker/wiki/Analyze-Repository)
 
-### 5. [Individual Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Individual-Commit-Query)
+### [Configuration](https://github.com/febkosq8/GStatTracker/wiki/Configuration)
 
-### 6. [Repository Commit Query](https://github.com/febkosq8/GStatTracker/wiki/Repository-Commit-Query)
-
-### 7. [Analyze Repository](https://github.com/febkosq8/GStatTracker/wiki/Analyze-Repository)
-
-### 8. [Configuration](https://github.com/febkosq8/GStatTracker/wiki/Configuration)
-
-## Features
-
-You can find a list of top features of our application [here](https://github.com/febkosq8/GStatTracker/wiki/Features)
-
-## Development Updates
-
-You can find more about the development of our application [here](https://github.com/febkosq8/GStatTracker/wiki/Development-Updates)
+### [Development Updates](https://github.com/febkosq8/GStatTracker/wiki/Development-Updates)
